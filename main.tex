@@ -1,0 +1,144 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\usepackage{pgfgantt}       % Gantt chart package
+\usepackage{caption}        % For custom caption styling (optional)
+\usepackage{lmodern}        % Better font rendering
+% \titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{1em}{}
+% \titleformat{\subsection}{\normalfont\large\bfseries}{\thesubsection}{1em}{}
+
+\title{TITLE}
+\author{Student Name \\ Supervisor Name \\ Institution or Department Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\textit{\textbf{\textcolor{red}{Please create a copy of this document.}}}
+\end{center}
+
+\textit{\textbf{Purpose of this Document:}
+This proposal/exposé is intended to formalize the initial planning phase of a small-scale research project. It outlines the problem statement, methodology, and milestones, ensuring that both the student and the supervisor share a common understanding of the project goals, scope, and timeline. The proposal will serve as a reference point throughout the project and can be revised in agreement if the direction evolves.}
+
+\section*{Abstract}
+\textit{
+Provide a brief summary (5–6 sentences) of your project idea.  
+\begin{itemize}
+    \item What is the main goal?  
+    \item What methods will be used?   
+    \item What do you expect to achieve?  
+\end{itemize}
+}
+
+\section{Motivation and Background}
+\textit{
+Explain why this project is interesting and important.  
+\begin{itemize}
+    \item What healthcare problem or NLP challenge does it address? 
+    \item Why is it relevant now?  
+    \item Why is this problem not yet solved? What are the limitations of current approaches?
+    \item What data will you work with and where do you get them?  
+    \item If applicable: Are there any ethical, legal, or practical issues related to your domain (e.g., patient data)?
+\end{itemize}
+}
+
+
+\section{Related Work}
+\textit{
+Summarize 2–4 papers or systems that are particularly relevant to your problem.  
+\begin{itemize}
+    \item What have others done in this area?  
+    \item How is your approach different or building upon prior work?  
+    \item What methodologies or datasets did they use?
+    \item How does your idea differ, improve upon, or extend their work?
+\end{itemize}
+}
+
+\section{Research Questions and Hypotheses}
+\textit{Describe your research goals and define the questions you would like to tackle.
+\begin{itemize}
+  \item What is/are the main research question(s) you aim to address?
+  \item What hypothesis would you like to test?
+  \item Why do you believe this hypothesis might be true?
+  \item What outcome would support or refute your hypothesis?
+  \item Are there any assumptions or limitations behind your hypothesis?
+\end{itemize}
+}
+
+\section{Proposed Methodology}
+\textit{
+Describe the steps and tools you will use. Be as specific as possible.
+\begin{itemize}
+  \item Is the data ready to be accessed and used? Are there any obstacles (e.g., privacy constraints)? Are the data annotated for you use case?
+  \item What preprocessing might be needed? (If you already did an exploratory data analysis, you can provide some insights here.)
+  \item What are the different stages of your project?
+  \item What NLP techniques or models will you use?
+  \item What kind of experiments will you run and why?
+  \item What metrics will you use to evaluate results?
+\end{itemize}
+}
+
+\section{Expected Results and Contributions}
+\textit{
+Briefly outline what you expect to learn or produce.
+\begin{itemize}[noitemsep]
+  \item What kind of findings do you expect (quantitative or qualitative)?
+  \item How will you interpret success? What would "good" performance look like?
+  \item Will you produce any reusable resources (e.g., code, annotated data)?
+  \item If applicable: How will your work help prepare for your Master's thesis?
+\end{itemize}
+}
+
+\section{Time Plan (Example)}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Time Period} & \textbf{Planned Activities}                        \\ \midrule
+Week 1–2             & Literature review, data access, problem refinement \\
+Week 3–5             & Data preprocessing, initial experiments            \\
+Week 6–8             & Model development, iterative testing               \\
+Week 9–10            & Evaluation, result analysis                        \\
+Week 11–12           & Final experiments, preparing report/presentation   \\ \bottomrule
+\end{tabular}
+\caption{The time plan for your work.}
+\label{tab:timeplan}
+\end{table}
+
+\textit{As part of your proposal, you are asked to include a simple Gantt chart outlining the main phases of your work over the specified period of time. This is not a fixed schedule but a tool to help you plan realistically, identify dependencies, and structure your time. Even a rough plan helps us ensure the project is feasible and appropriately scoped. You can find a template here; please copy it and add an image to the proposal. }
+\url{https://docs.google.com/spreadsheets/d/1o-W6H_kjWgG8spvu552mg-jN3zfZtMuMnu5sDBmy9jg/edit?usp=sharing}
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.9\linewidth]{gantt_template.png}
+    \caption{Caption}
+    \label{fig:placeholder}
+\end{figure}
+
+\section{Helpful LaTeX commands}
+\textit{Recommendes are using \texttt{booktabs} for tables, \texttt{cleveref} for easy referencing of tables, \texttt{todonotes} for TODO notes, etc.}
+
+\section{References}
+\textit{
+For citations, please refer to the *ACL templates. Prioritize peer-reviewed (!!) work. If you would like to use arxiv papers, check if they were cited or if there is any other ``proof'' of quality. 
+}
+
+% Example
+% \begin{thebibliography}{9}
+% \bibitem{devlin2018bert}
+% Devlin, J., Chang, M. W., Lee, K., \& Toutanova, K. (2018). BERT: Pre-training of deep bidirectional transformers for language understanding. arXiv preprint arXiv:1810.04805.
+% \end{thebibliography}
+
+\end{document}
